@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "updated_at": "2026-12-01 14:10:04",
-  "total_days": 104,
+  "updated_at": "2026-12-02 08:45:15",
+  "total_days": 105,
   "daily_data": [
     {
       "date": "2026/08/21",
@@ -1646,6 +1646,22 @@
       "fujiwara_stor_rate": 95.6,
       "fujiwara_stor_cap": 29644.0,
       "naramata_stor_rate": 99.1,
+      "yagisawa_stor_rate": 0.0,
+      "aimata_stor_rate": 0.0,
+      "rain_total": 0.0,
+      "sample_count": 50
+    },
+    {
+      "date": "2026/12/02",
+      "yubara_max": 2.61,
+      "yubara_min": 2.54,
+      "yubara_avg": 2.58,
+      "fujiwara_disch_max": 43.5,
+      "fujiwara_disch_avg": 31.69,
+      "fujiwara_inflow_avg": 41.55,
+      "fujiwara_stor_rate": 96.4,
+      "fujiwara_stor_cap": 29899.0,
+      "naramata_stor_rate": 99.3,
       "yagisawa_stor_rate": 0.0,
       "aimata_stor_rate": 0.0,
       "rain_total": 0.0,
