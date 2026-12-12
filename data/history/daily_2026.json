@@ -1,7 +1,7 @@
 {
   "year": "2026",
-  "updated_at": "2026-12-12 11:47:39",
-  "total_days": 115,
+  "updated_at": "2026-12-13 02:24:02",
+  "total_days": 116,
   "daily_data": [
     {
       "date": "2026/08/21",
@@ -1814,18 +1814,34 @@
     {
       "date": "2026/12/12",
       "yubara_max": 2.9,
-      "yubara_min": 2.64,
-      "yubara_avg": 2.73,
+      "yubara_min": 2.6,
+      "yubara_avg": 2.69,
       "fujiwara_disch_max": 48.5,
-      "fujiwara_disch_avg": 41.19,
-      "fujiwara_inflow_avg": 42.18,
-      "fujiwara_stor_rate": 96.9,
-      "fujiwara_stor_cap": 30041.0,
+      "fujiwara_disch_avg": 41.12,
+      "fujiwara_inflow_avg": 24.81,
+      "fujiwara_stor_rate": 97.0,
+      "fujiwara_stor_cap": 30065.0,
       "naramata_stor_rate": 100.0,
-      "yagisawa_stor_rate": 98.6,
-      "aimata_stor_rate": 15.3,
+      "yagisawa_stor_rate": 98.7,
+      "aimata_stor_rate": 14.8,
       "rain_total": 0.0,
-      "sample_count": 50
+      "sample_count": 85
+    },
+    {
+      "date": "2026/12/13",
+      "yubara_max": 2.72,
+      "yubara_min": 2.64,
+      "yubara_avg": 2.7,
+      "fujiwara_disch_max": 45.14,
+      "fujiwara_disch_avg": 43.58,
+      "fujiwara_inflow_avg": 0.0,
+      "fujiwara_stor_rate": 96.8,
+      "fujiwara_stor_cap": 30021.0,
+      "naramata_stor_rate": 99.9,
+      "yagisawa_stor_rate": 98.7,
+      "aimata_stor_rate": 14.7,
+      "rain_total": 0.0,
+      "sample_count": 15
     },
     {
       "date": ">>>>>>> 5f",
