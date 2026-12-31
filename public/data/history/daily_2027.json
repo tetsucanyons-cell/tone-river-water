@@ -1,0 +1,23 @@
+{
+  "year": "2027",
+  "updated_at": "2027-01-01 03:59:05",
+  "total_days": 1,
+  "daily_data": [
+    {
+      "date": "2027/01/01",
+      "yubara_max": 2.28,
+      "yubara_min": 2.28,
+      "yubara_avg": 2.28,
+      "fujiwara_disch_max": 14.12,
+      "fujiwara_disch_avg": 12.79,
+      "fujiwara_inflow_avg": 2.92,
+      "fujiwara_stor_rate": 93.1,
+      "fujiwara_stor_cap": 28858.0,
+      "naramata_stor_rate": 99.0,
+      "yagisawa_stor_rate": 98.7,
+      "aimata_stor_rate": 13.3,
+      "rain_total": 0.0,
+      "sample_count": 24
+    }
+  ]
+}
